@@ -4,7 +4,7 @@ certifi==2026.11.20
 charset-normalizer==3.5.3
 cssmin==0.2.0
 doctrine==0.6.0
-docutils==0.23
+docutils==0.23.1
 feedgenerator==2.2.1
 ghp-import==2.1.0
 graphviz==0.21
