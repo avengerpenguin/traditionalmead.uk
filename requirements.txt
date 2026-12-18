@@ -32,6 +32,6 @@ soupsieve==4.1.5
 tornado==6.6.2
 typogrify==2.1.0
 Unidecode==1.4.0
-urllib3==2.8.0
+urllib3==2.8.1
 voltaire==1.0.1
 webassets==3.0.0
