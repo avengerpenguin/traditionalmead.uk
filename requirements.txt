@@ -12,7 +12,7 @@ idna==3.22
 invoke==3.0.3
 Jinja2==3.1.6
 livereload==2.7.1
-Markdown==3.11.4
+Markdown==3.11.5
 markdown-it-py==4.4.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
